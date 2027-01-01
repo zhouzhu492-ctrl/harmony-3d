@@ -1,0 +1,18 @@
+{
+  "name": "Harmony 3D · 自然和弦",
+  "short_name": "自然和弦",
+  "description": "3D 现代极简低模 · 单人立体生态策略游戏（含自然之灵与共鸣渐强扩展）",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#DCEEF2",
+  "theme_color": "#6E9950",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
